@@ -65,6 +65,15 @@ export async function run(fn, extra = []) {
 }
 export async function snap(p, path) {
   await p.waitForTimeout(280)
+  // Numa máquina lenta a janela ainda está fechando, e os botões saem menores. Só mede com a tela parada.
+  await p.waitForFunction(
+    () =>
+      document
+        .getAnimations()
+        .every((a) => a.playState !== 'running' || a.effect?.getTiming().iterations === Infinity),
+    null,
+    { timeout: 4000 },
+  )
   const small = await p.evaluate(() =>
     Array.from(document.querySelectorAll('button,summary,input[type=range]'))
       .filter((el) => {
