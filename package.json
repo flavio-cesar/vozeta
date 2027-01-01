@@ -1,0 +1,22 @@
+{
+  "name": "vozeta",
+  "private": true,
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "scripts": {
+    "start": "node abrir.mjs",
+    "build": "vite build",
+    "test": "vite build && node tests/juntar.mjs && node tests/perda.mjs && node tests/prova.mjs && node tests/queda.mjs && node tests/recursos.mjs && node tests/falhas.mjs && node tests/descarte.mjs && node tests/regravar.mjs && node tests/longa.mjs",
+    "telas": "vite build && node tests/telas.mjs"
+  },
+  "dependencies": {
+    "@phosphor-icons/vue": "^2.2.1",
+    "vue": "^3.5.48"
+  },
+  "devDependencies": {
+    "@fontsource-variable/schibsted-grotesk": "^5.2.0",
+    "@vitejs/plugin-vue": "^6.1.2",
+    "playwright-core": "^1.66.1",
+    "vite": "^8.4.5"
+  }
+}

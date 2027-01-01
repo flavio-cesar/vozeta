@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gravando">Gravando</string>
+    <string name="toque_para_voltar">Toque para voltar ao roteiro</string>
+    <string name="compartilhar">Enviar para</string>
+    <string name="mic_celular">Microfone do celular</string>
+    <string name="mic_fone">Fone</string>
+    <string name="mic_usb">USB</string>
+    <string name="mic_bluetooth">Bluetooth</string>
+    <string name="mira">Aponte para o QR Code na tela do computador</string>
+</resources>
